@@ -11,7 +11,7 @@ An introductory notebook covering the fundamental concepts of NLP, including:
 - Tokenization techniques
 - Basic language representation methods
 
-### 📄 HW2.ipynb
+### 📄 Homework_2_MNLP.ipynb
 An advanced notebook exploring machine learning and deep learning approaches for NLP tasks, such as:
 - Text classification
 - Language modeling
